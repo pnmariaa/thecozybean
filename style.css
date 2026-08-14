@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E8DFC9;
+    color: #352A22;
+}
+
+
+
+header {
+    background-color: #49563C;
+    color: #E8DFC9;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-family: "Moon Dance", cursive;
+    font-size: 60px;
+    font-weight: 400;
+}
+
+header p {
+    margin-top: 5px;
+    font-family: "Amatic SC", cursive;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+
+
+
+nav {
+    background-color: #E8DFC9;
+    text-align: center;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+nav a {
+    color: #352A22;
+    text-decoration: none;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #596548;
+    color: #F5F0E4;
+}
+
+
+
+
+main {
+    background-color: #F5F0E4;
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 900px;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #596548;
+    font-family: "Amatic SC", cursive;
+    font-size: 35px;
+    margin-top: 35px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+
+
+
+ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+li {
+    transition: 0.3s;
+}
+
+li:hover {
+    color: #596548;
+    transform: translateX(5px);
+}
+
+
+
+
+img {
+    width: 400px;
+    max-width: 100%;
+    display: block;
+    margin-top: 20px;
+    border-radius: 8px;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+
+
+main p:last-child {
+    font-family: "Moon Dance", cursive;
+    font-size: 25px;
+}
+
+
+
+
+footer {
+    background-color: #49563C;
+    color: #E8DFC9;
+    text-align: center;
+    padding: 20px;
+}
+
